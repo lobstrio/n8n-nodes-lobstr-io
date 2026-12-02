@@ -16,6 +16,15 @@ An n8n chat agent that answers questions about local businesses with live Google
 
 Each tool call reads one page and costs 1 lobstr.io credit. The system message caps an answer at 8 calls; the example question above took 7 (one search, then the newest and the lowest rated reviews of three places).
 
+## What this template shows
+
+Four patterns that carry over to any agent that uses a community node as a tool:
+
+1. **Tool description.** The model reads it to pick a tool, so each one says what goes in and what comes back.
+2. **Defined by agent.** The model writes only these fields: the query, the place and the order of the reviews. The operation, the page size and the returned fields stay fixed.
+3. **Record Fields.** Each tool keeps only the fields the answer needs, 5 to 10 per record. A page of 20 places drops from 65.5 KB to 5.2 KB of JSON, and a page of 20 reviews from 30.7 KB to 3.4 KB: about ten times fewer tokens per call.
+4. **Budget.** Each call reads one page for 1 lobstr.io credit. The system message allows 8 calls per answer, and the reviews of 3 places at most unless the user asks for more.
+
 ## Setup
 
 1. On a self-hosted n8n, install the community node `@lobstrio/n8n-nodes-lobstr-io` from **Settings > Community nodes** ([installation guide](https://docs.n8n.io/integrations/community-nodes/installation-and-management/)).
