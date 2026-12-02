@@ -1,0 +1,63 @@
+{
+    "name": "@lobstrio/n8n-nodes-lobstr-io",
+    "version": "0.1.0",
+    "description": "n8n node for lobstr.io: structured data from websites (Google Maps places and reviews, Airbnb, Booking.com, listings, news, X and more), one call per page.",
+    "license": "MIT",
+    "homepage": "https://www.lobstr.io",
+    "keywords": [
+        "n8n-community-node-package",
+        "n8n",
+        "lobstr.io",
+        "web data",
+        "google maps",
+        "reviews",
+        "api"
+    ],
+    "author": {
+        "name": "lobstr.io",
+        "email": "developer@lobstr.io",
+        "url": "https://www.lobstr.io"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lobstrio/n8n-nodes-lobstr-io.git"
+    },
+    "scripts": {
+        "build": "n8n-node build",
+        "build:watch": "tsc --watch",
+        "dev": "n8n-node dev",
+        "lint": "n8n-node lint",
+        "lint:fix": "n8n-node lint --fix",
+        "release": "n8n-node release",
+        "prepublishOnly": "n8n-node prerelease"
+    },
+    "files": [
+        "dist"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "strict": true,
+        "credentials": [
+            "dist/credentials/LobstrIoApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/LobstrIo/LobstrIo.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@n8n/node-cli": "*",
+        "eslint": "9.32.0",
+        "prettier": "3.6.2",
+        "release-it": "^21.1.0",
+        "typescript": "5.9.2"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    },
+    "bugs": {
+        "url": "https://github.com/lobstrio/n8n-nodes-lobstr-io/issues"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
