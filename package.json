@@ -1,6 +1,6 @@
 {
     "name": "@lobstrio/n8n-nodes-lobstr-io",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "n8n node for lobstr.io: structured data from websites (Google Maps places and reviews, Airbnb, Booking.com, listings, news, X and more), one call per page.",
     "license": "MIT",
     "homepage": "https://www.lobstr.io",

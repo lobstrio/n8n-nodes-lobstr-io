@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- A **Run** node shows its operation under its name on the canvas (`google_maps/reviews/list`).
+
 ## 0.1.1
 
 - Published from GitHub Actions with an npm provenance statement.

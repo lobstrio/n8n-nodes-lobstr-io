@@ -42,7 +42,9 @@ export class LobstrIo implements INodeType {
 		icon: { light: 'file:lobstrIo.svg', dark: 'file:lobstrIo.dark.svg' },
 		group: ['input'],
 		version: 1,
-		subtitle: '={{$parameter["operation"] === "run" ? $parameter["operationId"].cachedResultName || $parameter["operationId"].value : $parameter["operation"] + ": " + $parameter["resource"]}}',
+		// The editor hands a resource locator to the subtitle as its bare value: keep that last fallback.
+		subtitle:
+			'={{$parameter["operation"] === "run" ? ($parameter["operationId"].cachedResultName || $parameter["operationId"].value || $parameter["operationId"]) : $parameter["operation"] + ": " + $parameter["resource"]}}',
 		description:
 			'Get structured data from websites (places and reviews, homes, hotels, listings, news, posts and more), one call per page',
 		defaults: { name: 'lobstr.io' },
