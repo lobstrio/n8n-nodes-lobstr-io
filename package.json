@@ -1,6 +1,6 @@
 {
     "name": "@lobstrio/n8n-nodes-lobstr-io",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "n8n node for lobstr.io: structured data from websites (Google Maps places and reviews, Airbnb, Booking.com, listings, news, X and more), one call per page.",
     "license": "MIT",
     "homepage": "https://www.lobstr.io",
@@ -20,7 +20,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/lobstrio/n8n-nodes-lobstr-io.git"
+        "url": "git+https://github.com/lobstrio/n8n-nodes-lobstr-io.git"
     },
     "scripts": {
         "build": "n8n-node build",
@@ -32,7 +32,8 @@
         "prepublishOnly": "n8n-node prerelease"
     },
     "files": [
-        "dist"
+        "dist",
+        "!dist/**/*.tsbuildinfo"
     ],
     "n8n": {
         "n8nNodesApiVersion": 1,

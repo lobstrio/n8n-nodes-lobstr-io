@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Published from GitHub Actions with an npm provenance statement.
+- The package no longer ships the TypeScript build cache.
+
 ## 0.1.0
 
 - First version, for lobstr.io's API v2: run any operation of the catalog (one page or every page, following `next`), get an operation's options and record fields, search the catalog, get the balance, send feedback.
